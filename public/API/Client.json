@@ -1,0 +1,89 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars":"/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "We’re really happy to have found a partner like Hostcommerce. It’s allowed us to evolve as a business and it also allows us to focus on more of the projects we love to work on, like building beautiful, and effective websites for our clients.",
+        "name": "Angela Alina",
+        "position": "Owner, Stitchtopia"
+      },
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars":"/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "HostCommerce provided the most simplicity and ease for our eCommerce team. It made it easy for them to do one-click backups, create clone installs, and rely on rapid support, which was absolutely critical for us. ",
+        "name": "Sk Sinha",
+        "position": "Technology Manager, Bamboo Clothing"
+      },
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars":"/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "Ideally what we wanted was someone who would take care of it for us so we wouldn’t have to think about it, and that’s what WP Engine provided.",
+        "name": "David Jhon",
+        "position": "Co-founder, Shinez"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars":"/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "We’re really happy to have found a partner like Hostcommerce. It’s allowed us to evolve as a business and it also allows us to focus on more of the projects we love to work on, like building beautiful, and effective websites for our clients.",
+        "name": "Angela Alina",
+        "position": "Owner, Stitchtopia"
+      },
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars":"/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "HostCommerce provided the most simplicity and ease for our eCommerce team. It made it easy for them to do one-click backups, create clone installs, and rely on rapid support, which was absolutely critical for us. ",
+        "name": "Sk Sinha",
+        "position": "Technology Manager, Bamboo Clothing"
+      },
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars":"/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "Ideally what we wanted was someone who would take care of it for us so we wouldn’t have to think about it, and that’s what WP Engine provided.",
+        "name": "David Jhon",
+        "position": "Co-founder, Shinez"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars":"/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "We’re really happy to have found a partner like Hostcommerce. It’s allowed us to evolve as a business and it also allows us to focus on more of the projects we love to work on, like building beautiful, and effective websites for our clients.",
+        "name": "Angela Alina",
+        "position": "Owner, Stitchtopia"
+      },
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars":"/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "HostCommerce provided the most simplicity and ease for our eCommerce team. It made it easy for them to do one-click backups, create clone installs, and rely on rapid support, which was absolutely critical for us. ",
+        "name": "Sk Sinha",
+        "position": "Technology Manager, Bamboo Clothing"
+      },
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars":"/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "Ideally what we wanted was someone who would take care of it for us so we wouldn’t have to think about it, and that’s what WP Engine provided.",
+        "name": "David Jhon",
+        "position": "Co-founder, Shinez"
+      }
+    ]
+  }
+]

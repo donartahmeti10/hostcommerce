@@ -1,0 +1,44 @@
+.pricing{
+    nav{
+        .nav2-link{
+            color: #222;
+        }
+        .box .host{
+            color: #222;
+        }
+        .nav-right .first-button{
+            color: #222;
+        }
+        .nav-right svg{
+            color: #222;
+        }
+        .nav-logo{
+            content: url("../../assets/navbar/Group\ 633.png");
+            width: max(15px, 1vw);
+        }
+    }
+    .plans-container .wrapper .box .icon{
+        top: 10%;
+    }
+}
+
+.dark-mode .pricing{
+    nav{
+        .nav2-link{
+            color: #fff;
+        }
+        .box .host{
+            color: #fff;
+        }
+        .nav-right .first-button{
+            color: #fff;
+        }
+        .nav-right svg{
+            color: #fff;
+        }
+        .nav-logo{
+            content: url("../../assets/navbar/Group\ 6331.png");
+            width: max(15px, 1vw);
+        }
+    }
+}

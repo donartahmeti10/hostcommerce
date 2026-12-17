@@ -1,0 +1,95 @@
+.currency {
+    position: relative;
+    .line1 {
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+      gap: max(5px, .3vw);
+      .selected-currency{
+        width: max(20px, 1.5vw);
+        height: max(20px, 1.5vw);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        svg {
+          font-size: max(10px, .9vw);
+        }
+      }
+      .currency-title{
+        font-size: max(13px,1vw);
+        display: flex;
+        align-items: center;
+        margin-top: 2px;
+      }
+      p {
+        font-size: max(13px, 1vw);
+      }
+      .bg {
+        width: max(20px, 1.5vw);
+        height: max(20px, 1.5vw);
+        border-radius: 50%;
+        background-color: #31a54c;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        svg {
+          font-size: max(10px, .8vw);
+        }
+      }
+      .arrow {
+        display: flex;
+        align-items: center;
+        position: relative;
+        cursor: pointer;
+        svg {
+          font-size: max(13px, 1.2vw);
+          transition: .3s ease-in-out;
+        }
+        &:hover svg {
+          transform: rotate(180deg);
+        }
+      }
+    }
+  
+    .box {
+      position: absolute;
+      bottom: 2.2rem;
+     left:30%;
+      display: flex;
+      padding: max(8px, .8vw);
+      background-color: #fff;
+      border-radius: 5px;
+      @media (max-width:1200px) {
+        left: 20px;
+      }
+      .flex{
+        display: flex;
+        flex-direction: column;
+        
+      }
+      .items {
+        display: flex;
+        align-items: center;
+        cursor: pointer;
+        gap: 10px;
+        color: #000;
+        margin-top: 5px;
+        p{
+          font-size: max(13px,1.2vw);
+          cursor: pointer;
+        }
+      }
+      .icon-container{
+        width: max(20px, 1.5vw);
+        height: max(20px, 1.5vw);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        svg {
+          font-size: max(10px, .9vw);
+        }
+      }
+    }
+  }

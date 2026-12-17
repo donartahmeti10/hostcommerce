@@ -1,0 +1,29 @@
+[
+  {
+    "cls": "tab1",
+    "about": "Support",
+    "items": [
+      {
+        "title": "Help Center"
+      },
+      {
+        "title": "User Feedback"
+      },
+      {
+        "title": "P2P FAQ"
+      },
+      {
+        "title": "Cookie Policy"
+      },
+      {
+        "title": "Support"
+      },
+      {
+        "title": "Terms & Conditions"
+      },
+      {
+        "title": "FAQS"
+      }
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "cls": "tab1",
+    "about": "Resources",
+    "items": [
+      {
+        "title": "Resource Center"
+      },
+      {
+        "title": "Support Center"
+      },
+      {
+        "title": "Solution Center"
+      },
+      {
+        "title": "Partner Programs"
+      },
+      {
+        "title": "Agency Directory"
+      },
+      {
+        "title": "System Status"
+      },
+      {
+        "title": "Brand Assets"
+      },
+      {
+        "title": "More"
+      }
+    ]
+  }
+]

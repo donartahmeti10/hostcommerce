@@ -1,0 +1,33 @@
+[
+  {
+    "cls": "tab1",
+    "about": "Ressourcen",
+    "items": [
+        {
+            "title": "Ressourcenzentrum"
+        },
+        {
+            "title": "Support-Center"
+        },
+        {
+            "title": "Lösungszentrum"
+        },
+        {
+            "title": "Partnerprogramme"
+        },
+        {
+            "title": "Agenturverzeichnis"
+        },
+        {
+            "title": "Systemstatus"
+        },
+        {
+            "title": "Markenassets"
+        },
+        {
+            "title": "Mehr"
+        }
+    ]
+}
+  ]
+  

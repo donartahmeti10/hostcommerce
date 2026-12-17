@@ -1,0 +1,72 @@
+.sponsor-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+    gap: 100px;
+    &:hover .line{
+        animation-play-state: paused;
+    }
+    padding: 2.5% 15%;
+    gap:2rem;
+    @media (max-width:1000px) {
+        padding: 2.5% 5%;
+        gap:3rem 5rem;
+        justify-content: center;
+    }
+    .line{
+        display: flex;
+        align-items: center;
+        gap: max(100px,8vw);
+        animation:35s slide infinite linear;
+        cursor: pointer;
+        margin-right: max(15px,4vw);
+    }
+    .sponsor1{
+        content: url('../../../assets/fast/Avast1.webp');
+        width: max(100px,8vw);
+    }
+    .sponsor2{
+        content: url('../../../assets/fast/58825083e81acb96424ffabd.webp');
+        width: max(100px,8vw);
+    }
+    .sponsor3{
+        content: url('../../../assets/fast/589a4c2b5aa6293a4aac48c9.webp');
+        width: max(100px,8vw);
+    }
+    .sponsor4{
+        content: url('../../../assets/fast/Layer_21.webp');
+        width: max(100px,8vw);
+    }
+    .sponsor5{
+        content: url('../../../assets/fast/Dispatch-logo1.webp');
+        width: max(100px,8vw);
+    }
+}
+
+
+.dark-mode .sponsor-container{
+    .sponsor1{
+        content: url('../../../assets/fast/Avast.webp');
+        width: max(100px,8vw);
+    }
+    .sponsor4{
+        content: url('../../../assets/fast/Layer_2.webp');
+        width: max(100px,8vw);
+    }
+    .sponsor5{
+        content: url('../../../assets/fast/Dispatch-logo.webp');
+        width: max(100px,8vw);
+    }
+}
+
+
+
+@keyframes slide {
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(-100%);
+    }
+}

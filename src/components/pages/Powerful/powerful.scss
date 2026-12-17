@@ -1,0 +1,358 @@
+.powerful-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 5%;
+  margin-bottom: max(100px, 5vw);
+  .left-powerful {
+    width: 50%;
+    padding-left: 3%;
+    @media (max-width: 1000px) {
+      padding-left: 0;
+    }
+    h1 {
+      font-size: max(18px, 1.8vw);
+    }
+    p {
+      font-size: max(13px, 1vw);
+      font-weight: 400;
+      margin: max(10px, 1.5vw) 0;
+    }
+    .buttons {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: max(15px, 1.5vw);
+      .btn1 {
+        transition: 0.3s ease-in-out;
+        &:hover {
+          background-color: #fff !important;
+          color: var(--third-color) !important;
+          transition: 0.3s ease-in-out;
+        }
+      }
+      .btn {
+        font-size: max(12px, 0.8vw);
+        border-radius: max(20px, 1.5vw);
+        font-weight: 400;
+        padding: max(10px, 0.8vw) max(25px, 2vw) max(10px, 0.8vw);
+        color: #000;
+        border: 1px solid var(--second-color);
+        cursor: pointer;
+        position: relative;
+        z-index: 1;
+        overflow: hidden;
+      }
+      .btn:hover {
+        color: #fff !important;
+        border: 1px solid var(--third-color) !important;
+        background: var(--third-color) !important;
+      }
+    }
+  }
+  .right-powerful {
+    width: 50%;
+    margin-left: 20%;
+    @media (max-width: 600px) {
+      margin-left: 0;
+    }
+    .image {
+      content: url("../../../assets/fast/60f70ce2456b7398f6e775f0_Online\ Store.webp");
+      width: max(100px, 35vw);
+      z-index: -1;
+      position: relative;
+    }
+    .box1 {
+      width: 13%;
+      height: 12%;
+      border-radius: max(20px, 5vw);
+      padding: max(10px, 1vw) max(15px, 1.5vw);
+      box-shadow: rgba(0, 0, 0, 0.1) 0px 20px 25px -5px,
+        rgba(0, 0, 0, 0.04) 0px 10px 10px -5px;
+      position: absolute;
+      background-color: #fff;
+      top: 10%;
+      right: 30%;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      @media (max-width: 1200px) {
+        width: 14.3%;
+      }
+      p {
+        font-size: max(10px, 0.8vw);
+      }
+    }
+    .icon-container1 {
+      width: max(25px, 2vw);
+      height: max(25px, 2vw);
+      background-color: #d8caec;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 3px;
+      .icon {
+        width: max(10%, 3vw);
+        height: max(10%, 3vw);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        z-index: 10;
+        .ic {
+          content: url("../../../assets/Subscribe/15.svg");
+          width: max(16px, 1.2vw);
+        }
+        .circle-power {
+          width: max(8px, 0.6vw);
+          height: max(8px, 0.6vw);
+          border-radius: 50%;
+          position: absolute;
+          z-index: -1;
+          top: 25%;
+          left: 10%;
+          background-color: #8431ff;
+        }
+      }
+    }
+    .box2 {
+      width: 13%;
+      height: 12%;
+      border-radius: max(20px, 5vw);
+      padding: max(10px, 1vw) max(15px, 1.5vw);
+      box-shadow: rgba(0, 0, 0, 0.1) 0px 20px 25px -5px,
+        rgba(0, 0, 0, 0.04) 0px 10px 10px -5px;
+      position: absolute;
+      background-color: #fff;
+      bottom: 23%;
+      right: 33%;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      @media (max-width: 1200px) {
+        width: 14%;
+      }
+      p {
+        font-size: max(10px, 0.8vw);
+      }
+    }
+    .icon-container2 {
+      width: max(25px, 2vw);
+      height: max(25px, 2vw);
+      background-color: #fcd6d6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 3px;
+      .icon1 {
+        width: max(10%, 3vw);
+        height: max(10%, 3vw);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        z-index: 10;
+        .ic1 {
+          content: url("../../../assets/Subscribe/7243196211594941576.svg");
+          width: max(16px, 1.3vw);
+        }
+        .circle-power1 {
+          width: max(8px, 0.6vw);
+          height: max(8px, 0.6vw);
+          border-radius: 50%;
+          position: absolute;
+          z-index: -1;
+          bottom: 22%;
+          right: 25%;
+          background-color: #ee3f3f;
+        }
+      }
+    }
+    .box3 {
+      width: 14%;
+      height: 13%;
+      border-radius: max(20px, 5vw);
+      padding: max(10px, 1vw) max(15px, 1.5vw);
+      box-shadow: rgba(0, 0, 0, 0.1) 0px 20px 25px -5px,
+        rgba(0, 0, 0, 0.04) 0px 10px 10px -5px;
+      position: absolute;
+      background-color: #fff;
+      bottom: -8%;
+      right: 20%;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      @media (max-width: 1200px) {
+        width: 16%;
+      }
+      p {
+        font-size: max(10px, 0.8vw);
+      }
+    }
+    .icon-container3 {
+      width: max(25px, 2vw);
+      height: max(25px, 2vw);
+      background-color: #f5d383;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 3px;
+      .icon2 {
+        width: max(10%, 3vw);
+        height: max(10%, 3vw);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        z-index: 10;
+        .ic2 {
+          content: url("../../../assets/Subscribe/Group\ 38475.svg");
+          width: max(16px, 1.3vw);
+        }
+        .circle-power2 {
+          width: max(8px, 0.6vw);
+          height: max(8px, 0.6vw);
+          border-radius: 50%;
+          position: absolute;
+          z-index: -1;
+          bottom: 22%;
+          right: 25%;
+          background-color: #eca809;
+        }
+      }
+    }
+  }
+}
+
+.dark-mode .powerful-container {
+  .btn2 {
+    background-color: transparent;
+    border: 1.5px solid #fff;
+    color: #fff;
+  }
+  .right-powerful .icon-container1,
+  .icon-container2,
+  .icon-container3 {
+    opacity: 1;
+  }
+  .right-powerful .icon-container1{
+    background-color:#36346C;
+  }
+  .right-powerful .icon-container2{
+    background-color: #5A4056;
+  }
+  .right-powerful .icon-container3{
+    background-color:#927834;
+  }
+  .right-powerful .icon-container1 .ic{
+    filter: invert(83%) sepia(100%) saturate(12%) hue-rotate(198deg) brightness(103%) contrast(104%);
+  }
+  .right-powerful .icon-container2 .ic1{
+    filter: invert(83%) sepia(100%) saturate(12%) hue-rotate(198deg) brightness(103%) contrast(104%);
+  }
+  .right-powerful .icon-container3 .ic2{
+    filter: invert(83%) sepia(100%) saturate(12%) hue-rotate(198deg) brightness(103%) contrast(104%);
+  }
+  .right-powerful .box1,
+  .box2,
+  .box3 {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(8px);
+    p {
+      color: #fff;
+    }
+  }
+  .left-powerful .buttons .btn {
+    color: rgb(108, 47, 229);
+    &:hover {
+      color: #fff;
+    }
+  }
+}
+
+@media (max-width: 1000px) {
+  .powerful-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 3rem;
+    .left-powerful {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+      .buttons {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    }
+    .right-powerful {
+      width: 70%;
+      @media (max-width: 600px) {
+        width: 100%;
+      }
+      .image {
+        width: 100%;
+      }
+      .box1 {
+        width: 17%;
+        height: 7%;
+        top: 30%;
+        right: 37%;
+        @media (max-width: 850px) {
+          width: 19%;
+        }
+        @media (max-width: 750px) {
+          width: 21%;
+        }
+        @media (max-width: 680px) {
+          width: 24%;
+        }
+        @media (max-width: 600px) {
+          display: none;
+        }
+      }
+      .box2 {
+        width: 17%;
+        height: 7.5%;
+        bottom: 20%;
+        right: 60%;
+        @media (max-width: 850px) {
+          width: 19%;
+        }
+        @media (max-width: 750px) {
+          width: 21%;
+        }
+        @media (max-width: 680px) {
+          width: 24%;
+        }
+        @media (max-width: 600px) {
+          display: none;
+        }
+      }
+      .box3 {
+        width: 19%;
+        height: 8%;
+        right: 15%;
+        @media (max-width: 850px) {
+          width: 21.5%;
+        }
+        @media (max-width: 750px) {
+          width: 23.5%;
+        }
+        @media (max-width: 680px) {
+          width: 27%;
+        }
+        @media (max-width: 600px) {
+          display: none;
+        }
+      }
+    }
+  }
+}

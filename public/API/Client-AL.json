@@ -1,0 +1,89 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars": "/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "Ne jemi vërtet të lumtur që kemi gjetur një partner si Hostcommerce. Na mundëson të evoluojmë si biznes dhe gjithashtu na lejon të përqendrohemi në më shumë nga projektet që duam të punojmë, si ndërtimi i faqeve të bukura dhe efektive për klientët tanë.",
+        "name": "Angela Alina",
+        "position": "Pronare, Stitchtopia"
+      },
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars": "/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "HostCommerce ofroi thjeshtësinë dhe lehtësinë më të madhe për ekipin tonë të tregtisë elektronike. E bëri të lehtë për ta të bënin kopje rezervë me një klikim, të krijonin instalime klone dhe të mbështeteshin në mbështetjen e shpejtë, gjë që ishte absolutisht kritike për ne.",
+        "name": "Sk Sinha",
+        "position": "Menaxher i Teknologjisë, Veshje bambuje"
+      },
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars": "/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "Në mënyrë ideale ajo që ne donim ishte dikush që do të kujdesej për të për ne, në mënyrë që ne të mos na duhej të mendonim për të, dhe kjo është ajo që siguroi WP Engine.",
+        "name": "David Jhon",
+        "position": "Bashkëthemeluesi, Shinez"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars": "/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "Ne jemi vërtet të lumtur që kemi gjetur një partner si Hostcommerce. Na mundëson të evoluojmë si biznes dhe gjithashtu na lejon të përqendrohemi në më shumë nga projektet që duam të punojmë, si ndërtimi i faqeve të bukura dhe efektive për klientët tanë.",
+        "name": "Angela Alina",
+        "position": "Pronare, Stitchtopia"
+      },
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars": "/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "HostCommerce ofroi thjeshtësinë dhe lehtësinë më të madhe për ekipin tonë të tregtisë elektronike. E bëri të lehtë për ta të bënin kopje rezervë me një klikim, të krijonin instalime klone dhe të mbështeteshin në mbështetjen e shpejtë, gjë që ishte absolutisht kritike për ne.",
+        "name": "Sk Sinha",
+        "position": "Menaxher i Teknologjisë, Veshje bambuje"
+      },
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars": "/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "Në mënyrë ideale ajo që ne donim ishte dikush që do të kujdesej për të për ne, në mënyrë që ne të mos na duhej të mendonim për të, dhe kjo është ajo që siguroi WP Engine.",
+        "name": "David Jhon",
+        "position": "Bashkëthemeluesi, Shinez"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars": "/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "Ne jemi vërtet të lumtur që kemi gjetur një partner si Hostcommerce. Na mundëson të evoluojmë si biznes dhe gjithashtu na lejon të përqendrohemi në më shumë nga projektet që duam të punojmë, si ndërtimi i faqeve të bukura dhe efektive për klientët tanë.",
+        "name": "Angela Alina",
+        "position": "Pronare, Stitchtopia"
+      },
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars": "/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "HostCommerce ofroi thjeshtësinë dhe lehtësinë më të madhe për ekipin tonë të tregtisë elektronike. E bëri të lehtë për ta të bënin kopje rezervë me një klikim, të krijonin instalime klone dhe të mbështeteshin në mbështetjen e shpejtë, gjë që ishte absolutisht kritike për ne.",
+        "name": "Sk Sinha",
+        "position": "Menaxher i Teknologjisë, Veshje bambuje"
+      },
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars": "/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "Në mënyrë ideale ajo që ne donim ishte dikush që do të kujdesej për të për ne, në mënyrë që ne të mos na duhej të mendonim për të, dhe kjo është ajo që siguroi WP Engine.",
+        "name": "David Jhon",
+        "position": "Bashkëthemeluesi, Shinez"
+      }
+    ]
+  }
+]

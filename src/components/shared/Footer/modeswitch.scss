@@ -1,0 +1,24 @@
+.light-dark-mode {
+    background-color: #fff;
+    width: max(25px,3vw);
+    height: max(12px,1.3vw);
+    border-radius: 100vw;
+    cursor: pointer;
+    .mode {
+      width: max(8px,0.90vw);
+      height: max(8px,0.90vw);
+      margin: max(2px,0.20vw) max(2px,0.30vw) 0 max(2px,0.30vw);
+      background-color: #000;
+      border-radius: 50%;
+      transition: 0.3s ease-in-out;
+      -webkit-transition: 0.3s ease-in-out;
+    }
+  }
+  
+  .dark-mode .light-dark-mode {
+    background-color: #d1d1d1;
+    .mode {
+      margin-left: auto;
+    }
+  }
+  

@@ -1,0 +1,274 @@
+.maximize {
+  position: relative;
+  padding: 2.5% 0;
+  .text-maximize {
+    text-align: center;
+    h1 {
+      font-size: max(23px, 2vw);
+      font-weight: 500;
+      color: #0b1b36;
+    }
+  }
+  .middle-maximize {
+    margin-bottom: max(30px, 2.5vw);
+    position: relative;
+    .rec-arrow {
+      background-color: #fff !important;
+      width: max(35px, 3.33vw) !important;
+      height: max(50px, 3.33vw) !important;
+      border-radius: 50% !important;
+      display: flex !important;
+      align-items: center !important;
+      position: absolute !important;
+      justify-content: center !important;
+      border: none !important;
+      color: #000 !important;
+      z-index: 20 !important;
+    }
+    .rec-arrow-right {
+      position: absolute;
+      right: 0.5%;
+      top: 45%;
+      @media (max-width: 1000px) {
+        top: 43%;
+        right: 1%;
+      }
+      @media (max-width: 850px) {
+        display: none !important;
+      }
+    }
+    .rec-arrow-left {
+      position: absolute;
+      left: 0.5%;
+      top: 45%;
+      @media (max-width: 1000px) {
+        top: 43%;
+        left: 1%;
+      }
+      @media (max-width: 850px) {
+        display: none !important;
+      }
+    }
+    .rec-pagination {
+      display: flex;
+      font-size: max(15px,2vw) !important;
+    }
+    .rec-dot {
+      background-color: #e8e8e8 !important;
+      box-shadow: none !important;
+      width: max(13px, .7vw) !important;
+      height: max(13px, .7vw) !important;
+      margin-top: max(15px,1.5vw) !important;
+    }
+    .rec-dot_active {
+      background-color:var(--second-color) !important;
+      border: none !important;
+    }
+    .card-menu {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      width: 100%;
+    }
+    .menu-item {
+      width: 20%;
+      display: flex;
+      flex-direction: column;
+      flex-wrap: wrap;
+      position: relative;
+      cursor: pointer;
+      margin: max(15px, 3vw) 0 max(10px, 1vw);
+      z-index: 3;
+      @media (max-width: 1250px) {
+        width: 30%;
+      }
+      @media (max-width: 1000px) {
+        width: 40%;
+      }
+      @media (max-width: 700px) {
+        width: 60%;
+      }
+      @media (max-width: 500px) {
+        width: 80%;
+      }
+      @media (max-width: 450px) {
+        width: 90%;
+      }
+      &:hover .boxes {
+        width: calc(80% - max(10px, 1.25vw));
+        height: calc(90% - max(10px, 1.25vw));
+        bottom: max(10px, 1.25vw);
+        @media (max-width: 1000px) {
+          height: calc(85% - max(10px, 1.25vw));
+        }
+      }
+        &:hover{
+          .background{
+              display: flex;
+          }
+          .shadow{
+            display: flex;
+          }
+         .bottom-chosen h2, p{
+          color: #fff;
+          z-index: 2;
+         }
+         .icon-container .icon1{
+          filter: invert(100%) sepia(67%) saturate(0%) hue-rotate(51deg) brightness(110%) contrast(101%);
+         }
+         .icon-container{
+          background: rgba(255, 255, 255, 0.2) !important;
+          backdrop-filter: blur(8px) !important;
+          -webkit-backdrop-filter: blur(8px) !important;
+         }
+        .bottom-chosen{
+          // background: url("../../../assets/home/Rectangle\ 60.png");
+          // background-size: cover;
+          // background-repeat: no-repeat;
+          // background-position: center;
+          width: 100%;
+          height: 100%;
+          box-shadow: none;
+        }
+        }
+      .boxes {
+        transition: 0.5s ease-in-out;
+        -webkit-transition: 0.5s ease-in-out;
+        position: absolute;
+        z-index: 1;
+        right: 5%;
+        bottom: 3%;
+        width: 100%;
+        height: 97%;
+        border-radius: 30px;
+        background: #cfefdf;
+      }
+      .image1 {
+        width: 100%;
+        height: 100%;
+        z-index: 2;
+      }
+      .bottom-chosen {
+        background: #fff;
+        position: relative;
+        border-radius: 30px;
+        padding: max(10px, 1vw) max(20px, 1.5vw) max(10px, 3.5vw);
+        margin-top: 5%;
+        display: flex;
+        flex-direction: column;
+        z-index: 5;
+        box-shadow: rgba(0, 0, 0, 0.15) 1.95px 3px 2.6px;
+        h2 {
+          font-size: max(13px, 1vw);
+          margin: max(8px, 0.7vw) 0;
+        }
+        p {
+          font-size: max(10px, 0.8vw);
+          font-weight: 400;
+        }
+      }
+      .background {
+        display: none;
+        .image2{
+          position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        border-radius: 30px;
+        }
+      }
+      .shadow {
+        display: none;
+        background: linear-gradient(
+          89deg,
+          rgba(15, 13, 15, 0.7),
+          hsla(0, 0%, 0%, 0.58)
+        );
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        border-radius: 30px;
+      }
+      .icon-container {
+        width: max(10%, 3vw);
+        height: max(10%, 3vw);
+        padding: 7px 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 5px;
+        .icon1 {
+          width: max(15px, 1.5vw);
+        }
+      }
+      .bg-container{
+        width: max(10%, 3vw);
+        height: max(10%, 3vw);
+        padding: max(5px,.4vw) 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        z-index: 10;
+        .circle{
+          width: max(10px, 1.1vw);
+          height: max(10px, 1.1vw);
+          border-radius: 50%;
+          position: absolute;
+          z-index: -1;
+          top: 0;
+          right: 15%;
+        }
+        .circle1{
+          width: max(10px, 1vw);
+          height: max(10px, 1vw);
+          border-radius: 50%;
+          position: absolute;
+          z-index: -1;
+          bottom: 0;
+          right: 15%;
+        }
+        .circle2{
+          width: max(10px, 1vw);
+          height: max(10px, 1vw);
+          border-radius: 50%;
+          position: absolute;
+          z-index: -1;
+          top: 0;
+          left: 15%;
+        }
+        .circle3{
+          width: max(8px, .8vw);
+          height: max(8px, .8vw);
+          border-radius: 50%;
+          position: absolute;
+          z-index: -1;
+          top: 0;
+          left: 18%;
+        }
+      }
+    }
+  }
+}
+
+.dark-mode .maximize{
+  .text-maximize h1{
+    color: #fff;
+  }
+  .middle-maximize .menu-item .bottom-chosen{
+    background-color: #3F4D67;
+    h2, p{
+      color: #fff;
+    }
+  }
+  .middle-maximize .menu-item .icon-container{
+    opacity: 0.7;
+  }
+  .middle-maximize .menu-item .boxes{
+    background-color: #192842 !important;
+  }
+}

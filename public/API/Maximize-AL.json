@@ -1,0 +1,125 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "border": "#FF7BAC",
+        "color": "#FFE3ED",
+        "icon": "/Images/Features/icon1.webp",
+        "circle": "#FF7BAC",
+        "title": "Shitni më shumë globalisht",
+        "content": "Ne auditojmë performancën tuaj aktuale të reklamave, eksplorojmë mundësitë e blerjes së klientëve, automatizojmë raportimin dhe përmirësojmë dukshmërinë e të dhënave.",
+        "img": "/Images/Features/image7.webp"
+      },
+      {
+        "border": "#5D62FF",
+        "color": "#F0F0FF",
+        "icon": "/Images/Features/icon2.webp",
+        "circle1": "#5D62FF",
+        "title": "Mbrojtja e markës",
+        "content": "Sistemi ynë i kujdesshëm i monitorimit mban një sy vigjilent mbi produktin çdo ditë, duke identifikuar me shpejtësi çdo luhatje në ndjenjën e markës.",
+        "img": "/Images/Features/image8.webp"
+      },
+      {
+        "border": "#ECA809",
+        "color": "#FBEDCA",
+        "icon": "/Images/Features/icon3.webp",
+        "circle2": "#ECA809",
+        "title": "Monitorim dhe mbështetje",
+        "content": "Ne monitorojmë vazhdimisht performancën tuaj në treg për të optimizuar përvojën tuaj të markës si për përvojat e desktopit ashtu edhe për ato celulare.",
+        "img": "/Images/Features/image9.webp"
+      },
+      {
+        "border": "#AA70FD",
+        "color": "#EEE1FB",
+        "icon": "/Images/Features/icon4.webp",
+        "circle3": "#AA70FD",
+        "title": "Karakteristika të fuqishme vendase",
+        "content": "Ndërtoni një dyqan më të zgjuar pa pasur nevojë të instaloni një grumbull aplikacionesh të ndryshme - gjithçka tashmë është e integruar dhe e dizajnuar për t'u shkallëzuar sipas nevojës.",
+        "img": "/Images/Features/image10.webp"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "border": "#FF7BAC",
+        "color": "#FFE3ED",
+        "icon": "/Images/Features/icon1.webp",
+        "circle": "#FF7BAC",
+        "title": "Shitni më shumë globalisht",
+        "content": "Ne auditojmë performancën tuaj aktuale të reklamave, eksplorojmë mundësitë e blerjes së klientëve, automatizojmë raportimin dhe përmirësojmë dukshmërinë e të dhënave.",
+        "img": "/Images/Features/image7.webp"
+      },
+      {
+        "border": "#5D62FF",
+        "color": "#F0F0FF",
+        "icon": "/Images/Features/icon2.webp",
+        "circle1": "#5D62FF",
+        "title": "Mbrojtja e markës",
+        "content": "Sistemi ynë i kujdesshëm i monitorimit mban një sy vigjilent mbi produktin çdo ditë, duke identifikuar me shpejtësi çdo luhatje në ndjenjën e markës.",
+        "img": "/Images/Features/image8.webp"
+      },
+      {
+        "border": "#ECA809",
+        "color": "#FBEDCA",
+        "icon": "/Images/Features/icon3.webp",
+        "circle2": "#ECA809",
+        "title": "Monitorim dhe mbështetje",
+        "content": "Ne monitorojmë vazhdimisht performancën tuaj në treg për të optimizuar përvojën tuaj të markës si për përvojat e desktopit ashtu edhe për ato celulare.",
+        "img": "/Images/Features/image9.webp"
+      },
+      {
+        "border": "#AA70FD",
+        "color": "#EEE1FB",
+        "icon": "/Images/Features/icon4.webp",
+        "circle3": "#AA70FD",
+        "title": "Karakteristika të fuqishme vendase",
+        "content": "Ndërtoni një dyqan më të zgjuar pa pasur nevojë të instaloni një grumbull aplikacionesh të ndryshme - gjithçka tashmë është e integruar dhe e dizajnuar për t'u shkallëzuar sipas nevojës.",
+        "img": "/Images/Features/image10.webp"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "border": "#FF7BAC",
+        "color": "#FFE3ED",
+        "icon": "/Images/Features/icon1.webp",
+        "circle": "#FF7BAC",
+        "title": "Shitni më shumë globalisht",
+        "content": "Ne auditojmë performancën tuaj aktuale të reklamave, eksplorojmë mundësitë e blerjes së klientëve, automatizojmë raportimin dhe përmirësojmë dukshmërinë e të dhënave.",
+        "img": "/Images/Features/image7.webp"
+      },
+      {
+        "border": "#5D62FF",
+        "color": "#F0F0FF",
+        "icon": "/Images/Features/icon2.webp",
+        "circle1": "#5D62FF",
+        "title": "Mbrojtja e markës",
+        "content": "Sistemi ynë i kujdesshëm i monitorimit mban një sy vigjilent mbi produktin çdo ditë, duke identifikuar me shpejtësi çdo luhatje në ndjenjën e markës.",
+        "img": "/Images/Features/image8.webp"
+      },
+      {
+        "border": "#ECA809",
+        "color": "#FBEDCA",
+        "icon": "/Images/Features/icon3.webp",
+        "circle2": "#ECA809",
+        "title": "Monitorim dhe mbështetje",
+        "content": "Ne monitorojmë vazhdimisht performancën tuaj në treg për të optimizuar përvojën tuaj të markës si për përvojat e desktopit ashtu edhe për ato celulare.",
+        "img": "/Images/Features/image9.webp"
+      },
+      {
+        "border": "#AA70FD",
+        "color": "#EEE1FB",
+        "icon": "/Images/Features/icon4.webp",
+        "circle3": "#AA70FD",
+        "title": "Karakteristika të fuqishme vendase",
+        "content": "Ndërtoni një dyqan më të zgjuar pa pasur nevojë të instaloni një grumbull aplikacionesh të ndryshme - gjithçka tashmë është e integruar dhe e dizajnuar për t'u shkallëzuar sipas nevojës.",
+        "img": "/Images/Features/image10.webp"
+      }
+    ]
+  }
+]

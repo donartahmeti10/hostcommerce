@@ -1,0 +1,66 @@
+.reduce-container{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+    padding: 0 5% 5%;
+    .left-reduce{
+        width: 50%;
+        .reduceimg{
+            content: url('../../../assets/home/premiere-reduce-security-risks.webp');
+            width: max(150px,35vw);
+        }
+    }
+    .right-reduce{
+        width: 50%;
+        padding-right: 10%;
+        @media (max-width:1000px) {
+            padding-right: 0;
+        }
+        h1{
+            font-size: max(18px,1.8vw);
+        }
+        p{
+            font-size: max(13px,1vw);
+            font-weight: 400;
+            margin: max(10px,1.5vw) 0;
+        }
+        .btn1{
+            svg{
+                font-size: max(15px,1.5vw);
+            }
+        }
+    }
+}
+
+
+@media (max-width:1000px) {
+    .reduce-container{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column-reverse;
+        gap: 3rem;
+        .left-reduce{
+            width: 50%;
+            @media (max-width:600px) {
+                width: 70%;
+            }
+            @media (max-width:450px) {
+                width: 90%;
+            }
+            .reduceimg{
+                width: 100%;
+            }
+        }
+        .right-reduce{
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+    }
+}

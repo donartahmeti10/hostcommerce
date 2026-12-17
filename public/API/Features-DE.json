@@ -1,0 +1,43 @@
+[
+        {
+            "img": "/Images/Features/img1.webp",
+            "title": "Website-Builder",
+            "content": "Ein einfacher, aber leistungsstarker E-Commerce-Website-Builder"
+        },
+        {
+            "img": "/Images/Features/img2.webp",
+            "title": "Einkaufswagen",
+            "content": "Die wesentlichen Einkaufswagenfunktionen, die Kunden lieben"
+        },
+        {
+            "img": "/Images/Features/img3.webp",
+            "title": "Geschäftsdesign",
+            "content": "Leistungsstarke, benutzerfreundliche Website-Design-Software"
+        },
+        {
+            "img": "/Images/Features/img4.webp",
+            "title": "Aufträge verwalten",
+            "content": "Die beste Auftragsmanagement-Software für den Betrieb Ihres Unternehmens"
+        },
+        {
+            "img": "/Images/Features/img5.webp",
+            "title": "Produkte verwalten",
+            "content": "Optimiertes Inventar- und Produktkatalogsystem"
+        },
+        {
+            "img": "/Images/Features/img6.webp",
+            "title": "Marketing & SEO",
+            "content": "Leistungsstarke E-Commerce-Marketing-Software für Ihr Unternehmen"
+        },
+        {
+            "img": "/Images/Features/img7.webp",
+            "title": "Kundensupport",
+            "content": "Rund um die Uhr, 7 Tage die Woche, das ganze Jahr über bereit, zu helfen"
+        },
+        {
+            "img": "/Images/Features/img8.webp",
+            "title": "Mobiles E-Commerce",
+            "content": "Online-Shops, optimiert für den mobilen Handel"
+        }
+    ]
+  

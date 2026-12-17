@@ -1,0 +1,32 @@
+[
+  {
+    "cls": "tab1",
+    "about": "Produkte",
+    "items": [
+        {
+            "title": "Wachstums-Marketing"
+        },
+        {
+            "title": "Marketing-Analytik"
+        },
+        {
+            "title": "Optimierung des Vertriebskanals"
+        },
+        {
+            "title": "Auftragsmanagement"
+        },
+        {
+            "title": "Multikanal-Management"
+        },
+        {
+            "title": "Marktplatz-Analytik"
+        },
+        {
+            "title": "Ausweitung des Vertriebskanals"
+        },
+        {
+            "title": "Mehr"
+        }
+    ]
+}
+  ]

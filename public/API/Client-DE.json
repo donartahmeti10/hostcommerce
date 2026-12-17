@@ -1,0 +1,89 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars": "/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "Wir sind wirklich glücklich, einen Partner wie Hostcommerce gefunden zu haben. Es hat uns ermöglicht, uns als Unternehmen weiterzuentwickeln, und es ermöglicht uns auch, uns auf mehr von den Projekten zu konzentrieren, die wir gerne bearbeiten, wie den Bau schöner und effektiver Websites für unsere Kunden.",
+        "name": "Angela Alina",
+        "position": "Inhaber, Stitchtopia"
+      },
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars": "/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "HostCommerce hat unserem eCommerce-Team die größte Einfachheit und Leichtigkeit geboten. Es ermöglichte ihnen, mit einem Klick Backups zu erstellen, Kloninstallationen zu erstellen und sich auf schnellen Support zu verlassen, was für uns absolut entscheidend war.",
+        "name": "Sk Sinha",
+        "position": "Technologiemananger, Bamboo Clothing"
+      },
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars": "/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "Ideal wäre es gewesen, wenn jemand sich darum gekümmert hätte, damit wir nicht darüber nachdenken müssten, und das ist genau das, was uns WP Engine bietet.",
+        "name": "David Jhon",
+        "position": "Mitbegründer, Shinez"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars": "/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "Wir sind wirklich glücklich, einen Partner wie Hostcommerce gefunden zu haben. Es hat uns ermöglicht, uns als Unternehmen weiterzuentwickeln, und es ermöglicht uns auch, uns auf mehr von den Projekten zu konzentrieren, die wir gerne bearbeiten, wie den Bau schöner und effektiver Websites für unsere Kunden.",
+        "name": "Angela Alina",
+        "position": "Inhaber, Stitchtopia"
+      },
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars": "/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "HostCommerce hat unserem eCommerce-Team die größte Einfachheit und Leichtigkeit geboten. Es ermöglichte ihnen, mit einem Klick Backups zu erstellen, Kloninstallationen zu erstellen und sich auf schnellen Support zu verlassen, was für uns absolut entscheidend war.",
+        "name": "Sk Sinha",
+        "position": "Technologiemananger, Bamboo Clothing"
+      },
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars": "/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "Ideal wäre es gewesen, wenn jemand sich darum gekümmert hätte, damit wir nicht darüber nachdenken müssten, und das ist genau das, was uns WP Engine bietet.",
+        "name": "David Jhon",
+        "position": "Mitbegründer, Shinez"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars": "/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "Wir sind wirklich glücklich, einen Partner wie Hostcommerce gefunden zu haben. Es hat uns ermöglicht, uns als Unternehmen weiterzuentwickeln, und es ermöglicht uns auch, uns auf mehr von den Projekten zu konzentrieren, die wir gerne bearbeiten, wie den Bau schöner und effektiver Websites für unsere Kunden.",
+        "name": "Angela Alina",
+        "position": "Inhaber, Stitchtopia"
+      },
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars": "/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "HostCommerce hat unserem eCommerce-Team die größte Einfachheit und Leichtigkeit geboten. Es ermöglichte ihnen, mit einem Klick Backups zu erstellen, Kloninstallationen zu erstellen und sich auf schnellen Support zu verlassen, was für uns absolut entscheidend war.",
+        "name": "Sk Sinha",
+        "position": "Technologiemananger, Bamboo Clothing"
+      },
+      {
+        "icon": "/Images/Features/face.webp",
+        "stars": "/Images/Features/image2.webp",
+        "rating": "(5.0)",
+        "title": "Ideal wäre es gewesen, wenn jemand sich darum gekümmert hätte, damit wir nicht darüber nachdenken müssten, und das ist genau das, was uns WP Engine bietet.",
+        "name": "David Jhon",
+        "position": "Mitbegründer, Shinez"
+      }
+    ]
+  }
+]

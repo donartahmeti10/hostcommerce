@@ -1,0 +1,32 @@
+[
+  {
+    "cls": "tab1",
+    "about": "Products",
+    "items": [
+      {
+        "title": "Growth Marketing"
+      },
+      {
+        "title": "Marketing Analytics"
+      },
+      {
+        "title": "Sales Channel Optimization"
+      },
+      {
+        "title": "Order Management"
+      },
+      {
+        "title": "Multichannel Management"
+      },
+      {
+        "title": "Marketplace Analytics"
+      },
+      {
+        "title": "Sales Channel Expansion"
+      },
+      {
+        "title": "More"
+      }
+    ]
+  }
+]

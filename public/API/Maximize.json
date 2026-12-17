@@ -1,0 +1,125 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "border": "#FF7BAC",
+        "color": "#FFE3ED",
+        "icon": "/Images/Features/icon1.webp",
+        "circle": "#FF7BAC",
+        "title": "Sell More Globally",
+        "content": "We audit your current advertising performance, explore customer acquisition opportunities, automate reporting and improve data visibility.",
+        "img": "/Images/Features/image7.webp"
+      },
+      {
+        "border": "#5D62FF",
+        "color": "#F0F0FF",
+        "icon": "/Images/Features/icon2.webp",
+        "circle1": "#5D62FF",
+        "title": "Brand protection",
+        "content": "Our diligent monitoring system keeps a watchful eye on product every day, swiftly pinpointing any fluctuations in brand sentiment.",
+        "img": "/Images/Features/image8.webp"
+      },
+      {
+        "border": "#ECA809",
+        "color": "#FBEDCA",
+        "icon": "/Images/Features/icon3.webp",
+        "circle2": "#ECA809",
+        "title": "Monitoring & support",
+        "content": "We continually monitor your marketplace performance to optimize your brand experience for both desktop and mobile experiences.",
+        "img": "/Images/Features/image9.webp"
+      },
+      {
+        "border": "#AA70FD",
+        "color": "#EEE1FB",
+        "icon": "/Images/Features/icon4.webp",
+        "circle3": "#AA70FD",
+        "title": "Powerful native features",
+        "content": "Build a smarter store with no need to install a pile of disparate apps—everything’s already built in and designed to scale as you need to.",
+        "img": "/Images/Features/image10.webp"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "border": "#FF7BAC",
+        "color": "#FFE3ED",
+        "icon": "/Images/Features/icon1.webp",
+        "circle": "#FF7BAC",
+        "title": "Sell More Globally",
+        "content": "We audit your current advertising performance, explore customer acquisition opportunities, automate reporting and improve data visibility.",
+        "img": "/Images/Features/image7.webp"
+      },
+      {
+        "border": "#5D62FF",
+        "color": "#F0F0FF",
+        "icon": "/Images/Features/icon2.webp",
+        "circle1": "#5D62FF",
+        "title": "Brand protection",
+        "content": "Our diligent monitoring system keeps a watchful eye on product every day, swiftly pinpointing any fluctuations in brand sentiment.",
+        "img": "/Images/Features/image8.webp"
+      },
+      {
+        "border": "#ECA809",
+        "color": "#FBEDCA",
+        "icon": "/Images/Features/icon3.webp",
+        "circle2": "#ECA809",
+        "title": "Monitoring & support",
+        "content": "We continually monitor your marketplace performance to optimize your brand experience for both desktop and mobile experiences.",
+        "img": "/Images/Features/image9.webp"
+      },
+      {
+        "border": "#AA70FD",
+        "color": "#EEE1FB",
+        "icon": "/Images/Features/icon4.webp",
+        "circle3": "#AA70FD",
+        "title": "Powerful native features",
+        "content": "Build a smarter store with no need to install a pile of disparate apps—everything’s already built in and designed to scale as you need to.",
+        "img": "/Images/Features/image10.webp"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "border": "#FF7BAC",
+        "color": "#FFE3ED",
+        "icon": "/Images/Features/icon1.webp",
+        "circle": "#FF7BAC",
+        "title": "Sell More Globally",
+        "content": "We audit your current advertising performance, explore customer acquisition opportunities, automate reporting and improve data visibility.",
+        "img": "/Images/Features/image7.webp"
+      },
+      {
+        "border": "#5D62FF",
+        "color": "#F0F0FF",
+        "icon": "/Images/Features/icon2.webp",
+        "circle1": "#5D62FF",
+        "title": "Brand protection",
+        "content": "Our diligent monitoring system keeps a watchful eye on product every day, swiftly pinpointing any fluctuations in brand sentiment.",
+        "img": "/Images/Features/image8.webp"
+      },
+      {
+        "border": "#ECA809",
+        "color": "#FBEDCA",
+        "icon": "/Images/Features/icon3.webp",
+        "circle2": "#ECA809",
+        "title": "Monitoring & support",
+        "content": "We continually monitor your marketplace performance to optimize your brand experience for both desktop and mobile experiences.",
+        "img": "/Images/Features/image9.webp"
+      },
+      {
+        "border": "#AA70FD",
+        "color": "#EEE1FB",
+        "icon": "/Images/Features/icon4.webp",
+        "circle3": "#AA70FD",
+        "title": "Powerful native features",
+        "content": "Build a smarter store with no need to install a pile of disparate apps—everything’s already built in and designed to scale as you need to.",
+        "img": "/Images/Features/image10.webp"
+      }
+    ]
+  }
+]

@@ -1,0 +1,204 @@
+.subscribe-container{
+   position: relative;
+    .sub{
+        background: url("../../../assets/Subscribe/—Pngtree—gradient\ technology\ sense\ cube\ banner_917541.png");
+        background-repeat: no-repeat !important;
+        background-size: cover !important;
+        background-position: center !important;
+        padding: 8% 0 8% 0;
+        width: 70%;
+        margin: 10% auto 0;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        text-align: center;
+        @media (max-width:1000px) {
+            width: 80%;
+            padding: 10% 0;
+        }
+        @media (max-width:920px) {
+            width: 100%;
+            padding: 13% 0;
+        }
+    .image1{
+        content: url('../../../assets/Subscribe/chat-dynamic-gradient.png');
+        position: absolute;
+        width: 15%;
+        left: -14%;
+        top: -45%;
+        @media (max-width:1000px) {
+            display: none;
+        }
+    }
+    .image2{
+        content: url('../../../assets/Subscribe/cube-dynamic-gradient.png');
+        position: absolute;
+        width: 15%;
+        right: -18%;
+        bottom: 0%;
+        @media (max-width:1000px) {
+            display: none;
+        }
+    }
+    h1{
+        font-size: max(17px,2vw);
+        color: #fff;
+        margin-bottom: max(15px,1.2vw);
+    }
+    .email-container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: max(20px, 1.5vw) auto 0;
+        background: #fff;
+        width: 50%;
+        border-radius: max(25px, 2vw);
+        @media (max-width:800px) {
+            width: 70%;
+        }
+        @media (max-width:500px) {
+            width: 95%;
+        }
+      }
+      span {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: max(12.5px, 1.15vw);
+        margin-left: max(13px,1.5vw);
+        color:#3D3D3D;
+      }
+      input {
+        border: 0;
+        padding: 0 max(4.5px, 0.25vw);
+        background: none;
+        flex: 1;
+        height: max(35px, 2.6vw);
+        font-size: max(10px, 0.8vw);
+        margin-left: max(10px, 1vw);
+        &::placeholder {
+          color: #707070;
+        }
+        &:focus {
+          outline: none;
+        }
+      }
+    }
+    .fire{
+        margin: 10% auto 0;
+        position: relative;
+        display: none;
+        align-items: center;
+        justify-content: space-between;
+        background-color: #121B3E;
+        width: 90%;
+        padding: 5% 2.5%;
+        border-top-left-radius:15px;
+        border-top-right-radius: 15px;
+        @media (max-width:800px) {
+            display: none;
+            flex-direction: column;
+            width: 100%;
+            text-align: center;
+            padding: 30% 3.5% 10% 3.5%;
+            .left-fire{
+                width: 100% !important;
+                .img-rocket{
+                    top: -30%;
+                    left: 40% !important;
+                }
+            }
+            .right-fire{
+                width: 100% !important;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+                @media (max-width:700px) {
+                    margin-top:max(100px,5vw);
+                }
+            }
+        }
+        @media (max-width:500px) {
+            padding: 50% 0 10% 0;
+            overflow: hidden;
+            .left-fire{
+                width: 100%;
+                .img-rocket{
+                    top: 0% !important;
+                    left: 15% !important;
+                }
+            }
+            .right-fire{
+                margin-top:max(70px,5vw);
+                @media (max-width:400px) {
+                    margin-top:max(130px,25vw);
+                }
+            }
+        }
+        .circle1{
+            content: url('../../../assets/Subscribe/chat-dynamic-gradient.png');
+            position: absolute;
+            width: 10%;
+            left: -3%;
+            top: -27%;
+            @media (max-width:1000px) {
+                display: none;
+            } 
+        }
+        .left-fire{
+            width: 40%;
+            .img-rocket{
+                position: absolute;
+                content: url('../../../assets/login/12-removebg-preview.webp');
+                width: max(280px,30vw);
+                top: -30%;
+                left: 10%;
+                @media (max-width:1600px) {
+                    top: -20%;
+                }
+            }
+        }
+        .right-fire{
+            width: 50%;
+            .text-fire{
+                display: flex;
+                align-items: center;
+                gap: max(5px,.5vw);
+                h1{
+                    font-size: max(20px,2.3vw);
+                    color: #fff;
+                }
+                .cl{
+                    color: var(--third-color);
+                }
+                .up{
+                    color: #fff;
+                    font-size: max(20px,2vw);
+                }
+            }
+            p{
+                font-size: max(13px,.9vw);
+                padding: max(20px,2vw) 0;
+                color: #9094A6;
+            }
+            .btn1{
+                svg{
+                    font-size: max(15px,1.5vw);
+                }
+            }
+        }
+    }
+}
+
+.dark-mode .subscribe-container{
+    .sub{
+        display: none;
+    }
+    .fire{
+        display: flex;
+    }
+}

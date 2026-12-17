@@ -1,0 +1,29 @@
+[
+    {
+        "cls": "tab1",
+        "about":"Solutions",
+        "items": [
+          {
+            "title": "eCommerce Web Design"
+          },
+          {
+            "title": "eCommerce Marketing"
+          },
+          {
+            "title":"Custom Development"
+          },
+          {
+            "title": "Start an Online Business"
+          },
+          {
+            "title": "Supported Payments"
+          },
+          {
+            "title": "Features"
+          },
+          {
+            "title": "How to Sell Online"
+          }
+        ]
+      }
+    ]

@@ -1,0 +1,125 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "border": "#FF7BAC",
+        "color": "#FFE3ED",
+        "icon": "/Images/Features/icon1.webp",
+        "circle": "#FF7BAC",
+        "title": "Weltweit mehr verkaufen",
+        "content": "Wir überprüfen Ihre aktuelle Werbeleistung, erkunden Möglichkeiten zur Kundengewinnung, automatisieren Berichterstattung und verbessern die Sichtbarkeit der Daten.",
+        "img": "/Images/Features/image7.webp"
+      },
+      {
+        "border": "#5D62FF",
+        "color": "#F0F0FF",
+        "icon": "/Images/Features/icon2.webp",
+        "circle1": "#5D62FF",
+        "title": "Markenschutz",
+        "content": "Unser sorgfältiges Überwachungssystem behält jeden Tag ein wachsames Auge auf das Produkt und erkennt schnell jede Schwankung im Markenempfinden.",
+        "img": "/Images/Features/image8.webp"
+      },
+      {
+        "border": "#ECA809",
+        "color": "#FBEDCA",
+        "icon": "/Images/Features/icon3.webp",
+        "circle2": "#ECA809",
+        "title": "Überwachung & Unterstützung",
+        "content": "Wir überwachen kontinuierlich Ihre Marktleistung, um Ihr Markenerlebnis für Desktop- und Mobilgeräte zu optimieren.",
+        "img": "/Images/Features/image9.webp"
+      },
+      {
+        "border": "#AA70FD",
+        "color": "#EEE1FB",
+        "icon": "/Images/Features/icon4.webp",
+        "circle3": "#AA70FD",
+        "title": "Leistungsstarke native Funktionen",
+        "content": "Errichten Sie einen intelligenteren Shop, ohne eine Vielzahl unterschiedlicher Apps installieren zu müssen—alles ist bereits integriert und für eine Skalierung nach Bedarf konzipiert.",
+        "img": "/Images/Features/image10.webp"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "border": "#FF7BAC",
+        "color": "#FFE3ED",
+        "icon": "/Images/Features/icon1.webp",
+        "circle": "#FF7BAC",
+        "title": "Weltweit mehr verkaufen",
+        "content": "Wir überprüfen Ihre aktuelle Werbeleistung, erkunden Möglichkeiten zur Kundengewinnung, automatisieren Berichterstattung und verbessern die Sichtbarkeit der Daten.",
+        "img": "/Images/Features/image7.webp"
+      },
+      {
+        "border": "#5D62FF",
+        "color": "#F0F0FF",
+        "icon": "/Images/Features/icon2.webp",
+        "circle1": "#5D62FF",
+        "title": "Markenschutz",
+        "content": "Unser sorgfältiges Überwachungssystem behält jeden Tag ein wachsames Auge auf das Produkt und erkennt schnell jede Schwankung im Markenempfinden.",
+        "img": "/Images/Features/image8.webp"
+      },
+      {
+        "border": "#ECA809",
+        "color": "#FBEDCA",
+        "icon": "/Images/Features/icon3.webp",
+        "circle2": "#ECA809",
+        "title": "Überwachung & Unterstützung",
+        "content": "Wir überwachen kontinuierlich Ihre Marktleistung, um Ihr Markenerlebnis für Desktop- und Mobilgeräte zu optimieren.",
+        "img": "/Images/Features/image9.webp"
+      },
+      {
+        "border": "#AA70FD",
+        "color": "#EEE1FB",
+        "icon": "/Images/Features/icon4.webp",
+        "circle3": "#AA70FD",
+        "title": "Leistungsstarke native Funktionen",
+        "content": "Errichten Sie einen intelligenteren Shop, ohne eine Vielzahl unterschiedlicher Apps installieren zu müssen—alles ist bereits integriert und für eine Skalierung nach Bedarf konzipiert.",
+        "img": "/Images/Features/image10.webp"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "border": "#FF7BAC",
+        "color": "#FFE3ED",
+        "icon": "/Images/Features/icon1.webp",
+        "circle": "#FF7BAC",
+        "title": "Weltweit mehr verkaufen",
+        "content": "Wir überprüfen Ihre aktuelle Werbeleistung, erkunden Möglichkeiten zur Kundengewinnung, automatisieren Berichterstattung und verbessern die Sichtbarkeit der Daten.",
+        "img": "/Images/Features/image7.webp"
+      },
+      {
+        "border": "#5D62FF",
+        "color": "#F0F0FF",
+        "icon": "/Images/Features/icon2.webp",
+        "circle1": "#5D62FF",
+        "title": "Markenschutz",
+        "content": "Unser sorgfältiges Überwachungssystem behält jeden Tag ein wachsames Auge auf das Produkt und erkennt schnell jede Schwankung im Markenempfinden.",
+        "img": "/Images/Features/image8.webp"
+      },
+      {
+        "border": "#ECA809",
+        "color": "#FBEDCA",
+        "icon": "/Images/Features/icon3.webp",
+        "circle2": "#ECA809",
+        "title": "Überwachung & Unterstützung",
+        "content": "Wir überwachen kontinuierlich Ihre Marktleistung, um Ihr Markenerlebnis für Desktop- und Mobilgeräte zu optimieren.",
+        "img": "/Images/Features/image9.webp"
+      },
+      {
+        "border": "#AA70FD",
+        "color": "#EEE1FB",
+        "icon": "/Images/Features/icon4.webp",
+        "circle3": "#AA70FD",
+        "title": "Leistungsstarke native Funktionen",
+        "content": "Errichten Sie einen intelligenteren Shop, ohne eine Vielzahl unterschiedlicher Apps installieren zu müssen—alles ist bereits integriert und für eine Skalierung nach Bedarf konzipiert.",
+        "img": "/Images/Features/image10.webp"
+      }
+    ]
+  }
+]

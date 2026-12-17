@@ -1,0 +1,194 @@
+.client-container {
+  position: relative;
+  padding: 2.5% 5%;
+  @media (max-width: 450px) {
+    padding: 2.5%;
+  }
+  .text-client {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: max(20px,2vw);
+    h1 {
+      font-size: max(23px, 2vw);
+      font-weight: 500;
+      color: #0b1b36;
+      margin-bottom: max(15px,1.5vw);
+    }
+    span {
+      font-size: max(13px, 1vw);
+    }
+  }
+  .middle-client {
+    margin-bottom: max(30px, 2.5vw);
+    position: relative;
+    .rec-arrow {
+      background-color: #fff !important;
+      width: max(35px, 3.33vw) !important;
+      height: max(50px, 3.33vw) !important;
+      border-radius: 50% !important;
+      display: flex !important;
+      align-items: center !important;
+      position: absolute !important;
+      justify-content: center !important;
+      border: none !important;
+      color: #000 !important;
+      z-index: 20 !important;
+    }
+    .rec-arrow-right {
+      position: absolute;
+      right: -5%;
+      @media (max-width: 500px) {
+        display: none !important;
+      }
+    }
+    .rec-arrow-left {
+      position: absolute;
+      left: -5%;
+      @media (max-width: 500px) {
+        display: none !important;
+      }
+    }
+    .rec-pagination {
+      display: flex;
+    }
+    .rec-dot {
+      background-color: #e8e8e8 !important;
+      box-shadow: none !important;
+      width: max(13px, .7vw) !important;
+      height: max(13px, .7vw) !important
+    }
+    .rec-dot_active {
+      background-color: var(--second-color) !important;
+      border: none !important;
+    }
+    .card-menu {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      flex: 1;
+      gap: 3.5rem 1.5vw;
+      margin: max(20px, 2vw) 0;
+      @media (max-width: 1300px) {
+        justify-content: center;
+        gap: 3.5rem 3rem;
+      }
+    }
+    .menu-item {
+      box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+      cursor: pointer;
+      width: calc(30% - 20px);
+      border-radius: max(10px, 0.8vw);
+      padding: max(15px, 1.2vw);
+      @media (max-width: 1450px) {
+        width: calc(33% - 20px);
+      }
+      @media (max-width: 1300px) {
+        width: calc(45% - 10px);
+      }
+      @media (max-width: 1000px) {
+        width: calc(65% - 10px);
+      }
+      @media (max-width: 700px) {
+        width: calc(80% - 10px);
+      }
+      @media (max-width: 550px) {
+        width: calc(90% - 10px);
+      }
+      @media (max-width: 450px) {
+        width: calc(100% - 10px);
+      }
+    }
+    .bottom-client {
+      display: flex;
+      flex-direction: column;
+      span {
+        font-size: max(13, 0.8vw);
+        padding-bottom: 5px;
+      }
+      small {
+        font-size: max(13px, 1vw);
+        color: var(--third-color);
+        margin-top: max(8px, 0.6vw);
+        border-top: 1px solid var(--third-color);
+        width: 30%;
+        padding-top: 5px;
+      }
+      h6 {
+        font-size: max(10px, 0.7vw);
+        color: #000000;
+        font-weight: 400;
+      }
+    }
+    .line {
+      display: flex;
+      align-items: center;
+      gap: max(10px, 1vw);
+      margin-bottom: max(15px, 1.2vw);
+      p {
+        font-size: max(13px, 1vw);
+        color: #ff4900;
+      }
+    }
+    .owner{
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: space-evenly;
+    }
+    .mana{
+      display: flex;
+      align-items: center;
+      gap: max(10px,1vw);
+      margin-top: max(10px,1vw);
+    }
+    .textt{
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      small{
+        width: 100%;
+      }
+    }
+    .icon1 {
+      width: max(55px, 3.5vw);
+    }
+    .iconn1{
+      width: max(55px, 3.5vw);
+      display: none;
+    }
+    .stars1 {
+      width: max(85px, 6vw);
+    }
+  }
+}
+
+
+.dark-mode{
+  .text-client h1{
+    color: #Fff;
+  }
+  .middle-client .menu-item{
+    background-color: #31415C;
+    h6{
+      color: #9AA2B0;
+    }
+  }
+  .client-container .middle-client .textt small{
+    color: #fff;
+    border: none;
+  }
+  .client-container .middle-client .bottom-client span{
+    color: #9AA2B0;
+  }
+  .client-container .middle-client .mana{
+    display: flex;
+  }
+  .client-container .middle-client .mana  .iconn1{
+    display: flex;
+  }
+  .client-container  .middle-client .icon1{
+    display: none;
+  }
+}

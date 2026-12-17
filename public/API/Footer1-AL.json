@@ -1,0 +1,32 @@
+[
+  {
+    "cls": "tab1",
+    "about": "Produktet",
+    "items": [
+        {
+            "title": "Marketingu i Rritjes"
+        },
+        {
+            "title": "Analiza e Marketingut"
+        },
+        {
+            "title": "Optimizimi i Kanalit të Shitjeve"
+        },
+        {
+            "title": "Menaxhimi i Porosisë"
+        },
+        {
+            "title": "Menaxhimi shumëkanalësh"
+        },
+        {
+            "title": "Analiza e tregut"
+        },
+        {
+            "title": "Zgjerimi i Kanalit të Shitjeve"
+        },
+        {
+            "title": "Më Shumë"
+        }
+    ]
+}
+  ]

@@ -1,0 +1,33 @@
+[
+  {
+    "cls": "tab1",
+    "about":"About us",
+    "items": [
+      {
+        "title": "Our Company"
+      },
+      {
+        "title": "Leadership Team"
+      },
+      {
+        "title": "Careers"
+      },
+      {
+        "to":"/contact",
+        "title": "Contact"
+      },
+      {
+        "title": "Customer Stories"
+      },
+      {
+        "title": "Legal"
+      },
+      {
+        "title": "Newsroom"
+      },
+      {
+        "title": "Privacy Policy"
+      }
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "img": "/Images/Features/img1.webp",
+    "title": "Website Builder",
+    "content": "A Simple Yet Powerful eCommerce Website Builder"
+  },
+  {
+    "img": "/Images/Features/img2.webp",
+    "title": "Shopping Cart",
+    "content": "The Essential Shopping Cart Features Customers Love"
+  },
+  {
+    "img": "/Images/Features/img3.webp",
+    "title": "Store Design",
+    "content": "Powerful, Easy-to-Use Website Design Software"
+  },
+  {
+    "img": "/Images/Features/img4.webp",
+    "title": "Manage Orders",
+    "content": "The Best Order Management Software for Running Your Business"
+  },
+  {
+    "img": "/Images/Features/img5.webp",
+    "title": "Manage Products",
+    "content": "Streamlined Inventory & Product Catalog"
+  },
+  {
+    "img": "/Images/Features/img6.webp",
+    "title": "Marketing & SEO",
+    "content": "Powerful eCommerce Marketing Software for Your Business"
+  },
+  {
+    "img": "/Images/Features/img7.webp",
+    "title": "Customer Support",
+    "content": "Ready to Help 24 hours a day, 7 days a week, all year round"
+  },
+  {
+    "img": "/Images/Features/img8.webp",
+    "title": "Mobile eCommerce",
+    "content": "Online Stores Optimized for Mobile Commerce"
+  }
+]
